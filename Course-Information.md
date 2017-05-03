@@ -9,3 +9,5 @@ When we have other homework that we want you to turn in, it will be posted on th
 ## Feedback
 We will provide significant written feedback on your major projects, and a mixture of written and verbal feedback on homework assignments and weekend labs. Anything that is on GitHub is "fair game" for us to look at and give you feedback on, or for a code review.
 
+## 1:1s
+You will have mandatory 1:1s with both instructors in the first two weeks of the course. After that, we will schedule you for two more mandatory 1:1s in the remainder of the course, and leave other 1:1 slots available. You can sign up for more 1:1s at will by entering your name in the Google sheet.
