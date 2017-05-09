@@ -1,8 +1,8 @@
 This doc is updated daily, with the newest assignment at the top.
 
 ## Tuesday, May 9
-1. Complete the [JS Control Flow training](https://github.com/SF-WDI-LABS/js-control-flow-training).
-2. Complete the [JS Data Types training](https://github.com/SF-WDI-LABS/js-data-types-training) if you didn't earlier.
+1. Complete the [JS Data Types training](https://github.com/SF-WDI-LABS/js-data-types-training).
+2. Work on the [JS Control Flow training](https://github.com/SF-WDI-LABS/js-control-flow-training). (Don't worry if you don't finish it.)
 3. Play with the JS Console & get comfortable declaring variables with `let` and `const` & using them later.
 
 ## Monday, May 8
