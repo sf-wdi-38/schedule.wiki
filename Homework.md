@@ -1,5 +1,13 @@
 This doc is updated daily, with the newest assignment at the top.
 
+## Thursday, May 11
+1. Finish the [JS Basics Problem Set](https://github.com/SF-WDI-LABS/problem-set-js-basics). THIS IS DUE by 9am Friday morning. Please submit by creating a pull request with your solution, following [these directions](https://github.com/SF-WDI-LABS/shared_modules/blob/master/how-to/submit-homework.md).
+2. Get through [Portfolio P2](https://github.com/sf-wdi-38/personal-portfolio), which means making sure you've added CSS and that your site is live on GitHub.
+
+## Wednesday, May 10
+1. Start work on the [JS Basics Problem Set](https://github.com/SF-WDI-LABS/problem-set-js-basics). This is DUE by Friday morning.
+2. Complete the [JS Control Flow training](https://github.com/SF-WDI-LABS/js-control-flow-training) that you started yesterday.
+
 ## Tuesday, May 9
 1. Complete the [JS Data Types training](https://github.com/SF-WDI-LABS/js-data-types-training).
 2. Work on the [JS Control Flow training](https://github.com/SF-WDI-LABS/js-control-flow-training). (Don't worry if you don't finish it.)
