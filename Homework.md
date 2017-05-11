@@ -1,4 +1,4 @@
-This doc is updated daily, with the newest assignment at the top.
+This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
 ## Thursday, May 11
 1. Finish the [JS Basics Problem Set](https://github.com/SF-WDI-LABS/problem-set-js-basics). THIS IS DUE by 9am Friday morning. Please submit by creating a pull request with your solution, following [these directions](https://github.com/SF-WDI-LABS/shared_modules/blob/master/how-to/submit-homework.md).
