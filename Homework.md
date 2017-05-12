@@ -1,5 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Friday, May 12
+1. Finish AND SUBMIT your [Personal Portfolio](https://github.com/sf-wdi-38/personal-portfolio) by 8am on Monday, making sure to include working JavaScript for your projects. Submit by adding links to [our Google doc](https://docs.google.com/spreadsheets/d/19baYsQr8BcsPz5E28qp1WYjeLUabz8B26EGnZEHQpmw/edit#gid=0) in addition to [creating a pull request](https://github.com/SF-WDI-LABS/shared_modules/blob/master/how-to/submit-homework.md). We will have our first peer code review on Monday morning, so ensure this code is ready to show to others in the class.
+
 ## Thursday, May 11
 1. Finish the [JS Basics Problem Set](https://github.com/SF-WDI-LABS/problem-set-js-basics). THIS IS DUE by 9am Friday morning. Please submit by creating a pull request with your solution, following [these directions](https://github.com/SF-WDI-LABS/shared_modules/blob/master/how-to/submit-homework.md).
 2. Get through [Portfolio P2](https://github.com/sf-wdi-38/personal-portfolio), which means making sure you've added CSS and that your site is live on GitHub.
