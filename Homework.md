@@ -1,5 +1,10 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+https://github.com/SF-WDI-LABS/iterator-methods
+## Monday, May 15
+1. You are highly encouraged to revisit the [function](https://github.com/SF-WDI-LABS/js-functions) & [iterator method](https://github.com/SF-WDI-LABS/iterator-methods) lectures from today and try all the examples.
+2. If you want an extra challenge and you feel you're ready for it, try to [build-your-own-iterators](https://github.com/SF-WDI-LABS/building-js-iterators-lab) (and make sure to look at the [solutions](https://github.com/SF-WDI-LABS/building-js-iterators-lab/tree/master/solutions)!)
+
 ## Friday, May 12
 1. Finish AND SUBMIT your [Personal Portfolio](https://github.com/sf-wdi-38/personal-portfolio) by 8am on Monday, making sure to include working JavaScript for your projects. Submit by adding links to [our Google doc](https://docs.google.com/spreadsheets/d/19baYsQr8BcsPz5E28qp1WYjeLUabz8B26EGnZEHQpmw/edit#gid=0) in addition to [creating a pull request](https://github.com/SF-WDI-LABS/shared_modules/blob/master/how-to/submit-homework.md). We will have our first peer code review on Monday morning, so ensure this code is ready to show to others in the class.
 
