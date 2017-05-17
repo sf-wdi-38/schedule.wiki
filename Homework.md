@@ -1,5 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Wednesday, May 17
+1. Finish AND TURN IN your [racing game](https://github.com/sf-wdi-38/project-00). We will be giving you written individual feedback later in the week on this project.
+
 ## Tuesday, May 16
 1. Please review jQuery DOM [Manipulation](http://api.jquery.com/category/manipulation/) & [Tree Traversal](http://api.jquery.com/category/traversing/tree-traversal/) Methods. You can also read the [lecture notes](https://github.com/SF-WDI-LABS/dom-events-jquery). For a fun challenge, try to "vandalize" the jQuery.com website as you go along (jQuery.com uses jQuery!).
 
