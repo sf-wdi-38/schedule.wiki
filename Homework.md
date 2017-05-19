@@ -1,8 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
 ## Friday, May 19 (Weekend Homework)
-1. Complete the [Javascript Objects Problem Set](https://github.com/SF-WDI-LABS/js-objects-training) to the best of your ability. Please fork & clone. Submit Monday by 9am.
-2. Complete the [Spotify Search](https://github.com/SF-WDI-LABS/spotify-search-lab) Ajax lab.
+1. Complete the [Javascript Objects Problem Set](https://github.com/SF-WDI-LABS/js-objects-training) to the best of your ability. Please fork & clone. Prioritize problems 1 & 2. Submit pull request for review by Monday @ 9am.
+2. Complete the [Spotify Search](https://github.com/SF-WDI-LABS/spotify-search-lab) Ajax lab. Also fork, clone, submit.
 
 ## Wednesday, May 17
 1. Finish AND TURN IN your [racing game](https://github.com/sf-wdi-38/project-00). We will be giving you written individual feedback later in the week on this project.
