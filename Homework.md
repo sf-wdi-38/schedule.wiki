@@ -1,7 +1,10 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
 ## Wednesday, May 24
-1. Complete the Mongo lab.
+1. Complete Sprint 1 from the [Mongoose book lab](https://github.com/SF-WDI-LABS/mongoose-books-app), including all of the challenges in #7. As you get started, take the time to read through the existing code and understand how it's working/what it's doing; this is an example of a fully-functional express app. **DO NOT do sprints 2 or 3**; we will talk more about them tomorrow.
+2. Edit the books app code to add a new field to our books: `language`. Make this fully functional: display the language on the HTML page, add that field to the form, and make sure that new books you create get a language saved correctly. (This is a great chance to practice thinking about how data flows through your app, from posting/saving in the database, to being retrieved & updated, to being deleted.)
+3. (Stretch goal, if you are bored) Refactor this app so that our controllers are actually contained in a separate file, using exports/imports appropriately. Instead of having callbacks on callbacks on callbacks in `server.js`, create a new file `controller.js` that has your functions inside of it, and import/reference them in `server.js`. As an example, you can look at [this app created by the instructors](https://github.com/SF-WDI-LABS/super-crud-api).
+
 
 ## Friday, May 19 (Weekend Homework)
 1. Complete the [Javascript Objects Problem Set](https://github.com/SF-WDI-LABS/js-objects-training) to the best of your ability. Please fork & clone. Prioritize problems 1 & 2. Submit pull request for review by Monday @ 9am.
