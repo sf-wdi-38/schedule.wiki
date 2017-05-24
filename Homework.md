@@ -3,7 +3,7 @@ This doc is updated daily, with the newest assignment at the top. Different goal
 ## Wednesday, May 24
 1. Work through the examples from the [Mongoose lecture](https://github.com/SF-WDI-LABS/mongoose) that we looked at before lunch, including fully integrating a database into your [Todo App](https://github.com/SF-WDI-LABS/mongoose/tree/master/starter-code).
 2. Complete Sprint 1 from the [Mongoose book lab](https://github.com/SF-WDI-LABS/mongoose-books-app), including all of the challenges in #7. As you get started, take the time to read through the existing code and understand how it's working/what it's doing; this is an example of a fully-functional express app. **DO NOT do sprints 2 or 3**; we will talk more about them tomorrow.
-3. As a bonus, modify the book schema to add a new property/field to our books: `language`. Make this fully functional: display the language on the HTML page, add that field to the form, and make sure that new books you create get a language saved correctly. (This is a great chance to practice thinking about how data flows through your app, from posting/saving in the database, to being retrieved & updated, to being deleted.)
+3. As a "full-stack" bonus, modify the book schema to add a new property/field to our books: `language`. Make this fully functional: display the language on the HTML page, add that field to the form, and make sure that new books you create get a language saved correctly. (This is a great chance to practice thinking about how data flows through your app, from posting/saving in the database, to being retrieved & updated, to being deleted.)
 4. For more practice, you are encouraged to try to build a simple Mongoose/Express application from scratch.
 
 ## Friday, May 19 (Weekend Homework)
