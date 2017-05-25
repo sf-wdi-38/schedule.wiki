@@ -1,5 +1,9 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Thursday, May 25
+1. In preparation for tomorrow, please sign up for a [heroku account](https://signup.heroku.com/?c=70130000001x9jEAAQ), and try to install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli).
+1. Finish Sprint 2 of the Book App, and if you have time Sprint 3.
+
 ## Wednesday, May 24
 1. Work through the examples from the [Mongoose lecture](https://github.com/SF-WDI-LABS/mongoose) that we looked at before lunch, including fully integrating a database into your [Todo App](https://github.com/SF-WDI-LABS/mongoose/tree/master/starter-code).
 2. Complete Sprint 1 from the [Mongoose book lab](https://github.com/SF-WDI-LABS/mongoose-books-app), including all of the challenges in #7. As you get started, take the time to read through the existing code and understand how it's working/what it's doing; this is an example of a fully-functional express app. **DO NOT do sprints 2 or 3**; we will talk more about them tomorrow.
