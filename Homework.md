@@ -1,5 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Friday, May 26
+1. Finish your [Personal API](https://github.com/SF-WDI-LABS/express-personal-api). Make sure it's deployed on Heroku. Submit by adding links to [our Google doc](https://docs.google.com/spreadsheets/d/19baYsQr8BcsPz5E28qp1WYjeLUabz8B26EGnZEHQpmw/edit#gid=0) in addition to [creating a pull request](https://github.com/SF-WDI-LABS/shared_modules/blob/master/how-to/submit-homework.md).
+
 ## Thursday, May 25
 1. In preparation for tomorrow, please sign up for a [heroku account](https://signup.heroku.com/?c=70130000001x9jEAAQ), and try to install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli).
 1. Finish Sprint 2 of the Book App, and if you have time Sprint 3.
