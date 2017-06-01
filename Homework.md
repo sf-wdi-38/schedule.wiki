@@ -1,5 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Thursday, June 1
+P1! If you're approved to code, then code or review Tunely! If not, keep working on planning!
+
 ## Wednesday, May 31
 1. Continue Tunely! Our expectation is that you finish at least through sprint 4 or 5. (If you don't get that far, you should at least read through those directions and look at solutions, because Tunely introduces some ideas about how to do edit/PUT requests.) Sprint 6 is a bonus sprint, and is a great thing to work on if you finish the others.
 2. In preparation for starting Project 1 tomorrow, think about 1-2 app ideas that you'd be interested in building. You'll be working in partners, so you won't necessarily build one of the ideas you come up with, but when you meet up with your partner tomorrow morning, you should be able to immediately jump into picking an idea and planning for it.
