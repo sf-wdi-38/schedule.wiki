@@ -1,5 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Monday, June 5
+P1! Friendly reminder to deploy as often as possible, so that you can more clearly isolate at which set of changes you broke Heroku!
+
 ## Thursday, June 1
 P1! If you're approved to code, then code or review Tunely! If not, keep working on planning!
 
