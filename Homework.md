@@ -1,7 +1,7 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
 ## Thursday, June 8
-Continue practicing React basics & JS class syntax.
+Continue practicing React basics & JS class syntax. Read [this blog post](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f) for a laugh.
 
 ## Monday, June 5
 P1! Friendly reminder to deploy as often as possible, so that you can more clearly isolate at which set of changes you broke Heroku!
