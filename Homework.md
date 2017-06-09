@@ -1,5 +1,9 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Friday, June 9
+1. Continue working on the [React Todo app](https://github.com/SF-WDI-LABS/react-todo-walkthrough-jquery) that we started in class on Friday afternoon. Please ensure that you get through at least sprint 3, using AJAX. We will go over those sprints on Monday morning, and also do sprints 4-6.
+2. Take some time to read the [React Component documentation](https://facebook.github.io/react/docs/react-component.html). It's quite thorough, and helps to explain how the different lifecycle hooks relate.
+
 ## Thursday, June 8
 Continue practicing React basics & JS class syntax. Read [this blog post](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f) for a laugh.
 
