@@ -1,5 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Monday, June 12
+1. To practice your React/Ajax skills, we'd like use to create a simple [Reddit Viewer app](https://github.com/sf-wdi-38/react-reddit-viewer). Give it your best shot. We'll review in the morning.
+
 ## Friday, June 9
 1. Continue working on the [React Todo app](https://github.com/SF-WDI-LABS/react-todo-walkthrough-jquery) that we started in class on Friday afternoon. Please ensure that you get through at least sprint 3, using AJAX. We will go over those sprints on Monday morning, and also do sprints 4-6.
 2. Take some time to read the [React Component documentation](https://facebook.github.io/react/docs/react-component.html). It's quite thorough, and helps to explain how the different lifecycle hooks relate.
