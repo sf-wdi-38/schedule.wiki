@@ -1,7 +1,7 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
 ## Tuesday, June 13
-1. Get as far into this MERN stack tutorial as you can (Sprint 5 deals with AJAX, Sprint 6 deals with Update/Delete). Unfortunately it will involve a lot of copy/paste, but it will give you a sense of how a full CRUD React app could be structured.
+1. Get as far into this [MERN-CRUD](https://github.com/SF-WDI-LABS/MERN-CRUD-Lab) tutorial as you can (Sprint 5 deals with AJAX, and Sprint 6 deals with Update/Delete). Unfortunately it will involve a lot of copy/paste, but it will give you a sense of how a full CRUD React app could be structured.
 1. Tomorrow we will be doing a react "build day", so brainstorm a few ideas -- it could be an API mashup, a game, or a CRUD app. Whatever you want to practice. You will have all day to build it. You are welcome to work in pairs.
 
 ## Monday, June 12
