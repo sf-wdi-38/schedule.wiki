@@ -1,5 +1,14 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Friday, June 16 (weekend!)
+1. Continue working on the [Ruby method drills](https://github.com/SF-WDI-LABS/ruby-method-drills). I recommend you work in this order:
+  * `arguments.rb`
+  * `strings.rb`
+  * `numbers.rb`
+  * `hashes.rb`
+  * `iterators.rb`
+I expect you to DEFINITELY get through arguments and strings, and also to start working on numbers. We will talk about questions you have from those 3 on Monday morning. You will need to TURN IN your solutions to ALL of the method drills by Wednesday morning, so the further you get through these this weekend, the less you'll need to do Monday or Tuesday nights, when you'll also have other code to work on.
+
 ## Thursday, June 15
 1. Prepare your lightning talk! We will present first thing in the morning.
 
