@@ -8,7 +8,7 @@ This doc is updated daily, with the newest assignment at the top. Different goal
   * `hashes.rb`
   * `iterators.rb`
 
-I expect you to DEFINITELY get through `arguments` and `strings`, and also to start working on numbers. We will talk about questions you have from those 3 on Monday morning. You will need to TURN IN your solutions to ALL of the method drills by Wednesday morning, so the further you get through these this weekend, the less you'll need to do Monday or Tuesday nights, when you'll also have other code to work on. (Stretch challenges, as usual, are optional.)
+I expect you to DEFINITELY get through `arguments` and `strings`, and also to start working on `numbers`. We will talk about questions you have from those 3 on Monday morning. You will need to TURN IN your solutions to ALL of the method drills by Wednesday morning, so the further you get through these this weekend, the less you'll need to do Monday or Tuesday nights, when you'll also have other code to work on. (Stretch challenges, as usual, are optional.)
 
 ## Thursday, June 15
 1. Prepare your lightning talk! We will present first thing in the morning.
