@@ -1,7 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
 ## Monday, June 19
-1. Review object oriented ruby, and take a stab at the [wheel of fortune](https://github.com/SF-WDI-LABS/wheel_of_fortune) lab. Try to get all the tests passing. If you have time, modify/extend the game as you see fit.
+1. Do [this reading](https://github.com/SF-WDI-LABS/ruby-oop-reading) on object-oriented ruby. It will review many of the things we talked about today, and also give a PREVIEW of Inheritance, which we will talk about tomorrow.
+1. Take a stab at the [wheel of fortune](https://github.com/SF-WDI-LABS/wheel_of_fortune) lab. Try to get all the tests passing. If you have time, modify/extend the game as you see fit.
 1. Continue plugging away at the method drills.
 
 ## Friday, June 16 (weekend!)
