@@ -1,5 +1,10 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Tuesday, June 20
+Take more time with either of our labs from today (Monsters or Go Fish), working through the questions you still had & continuing towards stretch goals.
+
+Also, make sure you TURN IN your Ruby method drills with a pull request by tomorrow morning.
+
 ## Monday, June 19
 1. Do [this reading](https://github.com/SF-WDI-LABS/ruby-oop-reading) on object-oriented ruby. It will review many of the things we talked about today, and also give a PREVIEW of Inheritance, which we will talk about tomorrow.
 1. Take a stab at the [wheel of fortune](https://github.com/SF-WDI-LABS/wheel_of_fortune) lab. Try to get all the tests passing. If you have time, modify/extend the game as you see fit.
