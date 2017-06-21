@@ -6,13 +6,13 @@ Tomorrow we begin using Ruby on Rails, a Ruby framework that is an alternative t
 
 1. The Rails project has an excellent series of [**Guides**](http://guides.rubyonrails.org/)! Guides are great resources especially when you have a broad goal or topic area (partials? Active Record associations?) but don't know exactly which method names to search for. 
 
-    For tonight, read and follow along with chapters 1-4 of the [Rails getting started guide](http://guides.rubyonrails.org/getting_started.html). This should take about **an hour** including the steps below. Pay special attention to the following questions:
+    For tonight, **read and follow along with chapters 1-4 of the [Rails getting started guide](http://guides.rubyonrails.org/getting_started.html)**. This should take about **an hour** including the steps below. Pay special attention to the following questions:
       * What are the guiding principles of Ruby on Rails?
       * What does the terminal command `rails new blog` do?
       * Spend 10-15 minutes exploring the directories and files Rails creates for you! For example, what do you think `app/views/layouts/application.html.erb` is doing for the project? How about `Gemfile`?
   <br>
 
-2. You'll also spend a lot of time with the [Rails **API** documentation](http://api.rubyonrails.org/).  This is a great resource when you need some specific information about a particular Rails method.  Read the "Welcome to Rails" section of the documentation home page. This should take around **15 minutes.** Prepare to share your answer for the following question:
+2. You'll also spend a lot of time with the [Rails **API** documentation](http://api.rubyonrails.org/).  This is a great resource when you need some specific information about a particular Rails method.  **Read the "Welcome to Rails" section of the API documentation home page**. This should take around **15 minutes.** Prepare to share your answer for the following question:
       * Which technologies you've used seem closest to Rails's Models, Views, and Controllers?
 
 
