@@ -1,5 +1,9 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Thursday, June 22
+1. Continue with [Rock'n Rails](https://github.com/SF-WDI-LABS/rock-n-rails).
+1. Read up on [Layouts and Rendering in Rails](http://guides.rubyonrails.org/layouts_and_rendering.html) and any other rails guides that pique your interest.
+
 ## Wednesday, June 21
 
 Tomorrow we begin using Ruby on Rails, a Ruby framework that is an alternative to Node and Express for developing web applications!  Tonight, explore a few of the resources that are available to you:
