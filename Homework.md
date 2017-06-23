@@ -1,5 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Friday, June 23 (Weekend Homework)
+1. This weekend we'll be doing a "time trial" style build of a [bog app](https://github.com/SF-WDI-LABS/bog_app). How fast can you build an app in rails? Can you beat your own time? Take notes as you go along. Build that muscle memory!
+
 ## Thursday, June 22
 1. Continue with [Rock'n Rails](https://github.com/SF-WDI-LABS/rock-n-rails).
 1. Read up on [Layouts and Rendering in Rails](http://guides.rubyonrails.org/layouts_and_rendering.html) and any other rails guides that pique your interest.
