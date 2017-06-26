@@ -3,8 +3,6 @@ This doc is updated daily, with the newest assignment at the top. Different goal
 
 ## Monday, June 26 
 1. Get as far as you can with the Rails [pet lab](https://github.com/SF-WDI-LABS/rails-pet-lab). You should definitely aim to finish part 1, setting up the pet-owner association. 
-
-Tips: 
   * Right after cloning, run `bundle update` and `bundle install` to update and install gems. 
   * Run `rails routes` and pay special attention to the way routes are set up for pets and owners!  
 
