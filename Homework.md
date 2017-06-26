@@ -1,5 +1,13 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+
+## Monday, June 26 
+1. Get as far as you can with the Rails [pet lab](https://github.com/SF-WDI-LABS/rails-pet-lab). You should definitely aim to finish part 1, setting up the pet-owner association. 
+
+Tips: 
+  * Right after cloning, run `bundle update` and `bundle install` to update and install gems. 
+  * Run `rails routes` and pay special attention to the way routes are set up for pets and owners!  
+
 ## Friday, June 23 (Weekend Homework)
 1. This weekend we'll be doing a "time trial" style build of a [bog app](https://github.com/SF-WDI-LABS/rails_bog_app). How fast can you build an app in rails? Can you beat your own time? Take notes as you go along. Build that muscle memory!
 
