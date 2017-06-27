@@ -2,7 +2,7 @@ This doc is updated daily, with the newest assignment at the top. Different goal
 
 ## Tuesday, June 27
 1. Review cookies & sessions.
-1. Dive in to <a href="https://github.com/SF-WDI-LABS/rails-pet-lab#part-v-owner--pet-validations">Pet Lab Part 5</a>. This step combines error handling and user sessions to create "flash messages". If you'd like to review part 1, you can check the <a href="https://github.com/SF-WDI-LABS/rails-pet-lab/tree/part-1-solution">part-1-solution branch</a>.
+1. Dive in to <a href="https://github.com/SF-WDI-LABS/rails-pet-lab#part-v-owner--pet-validations">Pet Lab Part 5</a>. This step combines error handling and user sessions to create "flash messages". Aim to finish the section that deals with owners, then feel free to move on to the pet portion if you have time. (If you'd like to review part 1, you can check the <a href="https://github.com/SF-WDI-LABS/rails-pet-lab/tree/part-1-solution">part-1-solution branch</a>.)
 
 ## Monday, June 26 
 1. Get as far as you can with the Rails [pet lab](https://github.com/SF-WDI-LABS/rails-pet-lab). You should definitely aim to finish part 1, setting up the pet-owner association. 
