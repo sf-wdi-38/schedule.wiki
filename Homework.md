@@ -2,7 +2,19 @@ This doc is updated daily, with the newest assignment at the top. Different goal
 
 
 ## Wednesday, June 28
-1. Add authentication to your pet lab.  Don't create a `User` model! Instead, add authentication for the `Owner` model. Use the <a href="https://github.com/SF-WDI-LABS/rails-auth/blob/master/tutorial.md">auth lesson tutorial</a> (caution: use `before_action` instead of `before_filter`) or the instructions from <a href="https://github.com/SF-WDI-LABS/public-library-app/blob/master/1_users_and_auth.md">library app part 1</a> as a reference. 
+
+1. In preparation for tomorrow, read the [asset pipeline rails guide](http://guides.rubyonrails.org/asset_pipeline.html), sections 1 and 2.
+
+**As you read, jot down answers to the following questions in your own words:**
+- What is fingerprinting, and how does it relate to caching?   
+- Why does the order of the files listed in the manifest matter?  
+- How should I use built-in view methods to include image assets in my HTML?   
+- How should I use built-in view methods to include image assets in my CSS?  
+- I want to use an external library that doesn't have a gem. Where should I put the library's code (what directory)?
+
+
+
+2. Add authentication to your pet lab.  Don't create a `User` model! Instead, add authentication for the `Owner` model. Use the <a href="https://github.com/SF-WDI-LABS/rails-auth/blob/master/tutorial.md">auth lesson tutorial</a> (caution: use `before_action` instead of `before_filter`) or the instructions from <a href="https://github.com/SF-WDI-LABS/public-library-app/blob/master/1_users_and_auth.md">library app part 1</a> as a reference. 
 
 ## Tuesday, June 27
 1. Review cookies & sessions.
