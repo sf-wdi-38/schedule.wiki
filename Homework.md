@@ -3,9 +3,7 @@ This doc is updated daily, with the newest assignment at the top. Different goal
 
 ## Wednesday, June 28
 
-1. In preparation for tomorrow, read the [asset pipeline rails guide](http://guides.rubyonrails.org/asset_pipeline.html), sections 1 and 2.
-
-**As you read, jot down answers to the following questions in your own words:**
+1. In preparation for tomorrow, read the [asset pipeline rails guide](http://guides.rubyonrails.org/asset_pipeline.html), sections 1 and 2. As you read, jot down answers to the following questions in your own words:
 - What is fingerprinting, and how does it relate to caching?   
 - Why does the order of the files listed in the manifest matter?  
 - How should I use built-in view methods to include image assets in my HTML?   
