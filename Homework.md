@@ -1,5 +1,8 @@
 This doc is updated daily, with the newest assignment at the top. Different goals for the night are listed in order of importance (i.e. do #1 first, then #2, etc).
 
+## Thursday, June 29
+1. Do your best on the [asset pipeline exercises](https://github.com/SF-WDI-LABS/rails-asset-pipeline/blob/master/exercises.md) (ignoring the bonus challenge).
+1. To get a jump start on tomorrow, [watch about 10-minutes of this video](https://www.youtube.com/watch?v=WBJ3hdcM7G8&feature=youtu.be&t=5m16s) in which rubyist Jim Weirich live-codes a "number to roman numeral" converter, using the [Test Driven Development methodology](https://en.wikipedia.org/wiki/Test-driven_development) of "red", "green", "refactor". Don't worry about the exact code he is writing -- we'll be using a different setup in class. But try to understand his _approach_ and his _process_. What stands out? What is surprising?
 
 ## Wednesday, June 28
 
